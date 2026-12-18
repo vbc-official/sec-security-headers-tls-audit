@@ -1,0 +1,17 @@
+{
+  "name": "sec-security-headers-tls-audit",
+  "displayName": "Auditing HTTP Security Headers, HSTS, and TLS Cipher Suites (Kiểm toán HTTP Security Headers, HSTS và bộ mã hóa TLS)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/sec-security-headers-tls-audit",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Auditing HTTP Security Headers, HSTS, and TLS Cipher Suites | Kiểm toán HTTP Security Headers, HSTS và bộ mã hóa TLS - Kiểm tra và cấu hình HTTP security header",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply sec-security-headers-tls-audit (Kiểm toán HTTP Security Headers, HSTS và bộ mã hóa TLS) to my current task",
+    "Validate inputs and checklist for sec-security-headers-tls-audit"
+  ]
+}
